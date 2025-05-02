@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Large model files
+*.pth
+*.h5
+*.onnx
+
+# Weights & Biases
+wandb/
+
+# Dataset files
+asl_dataset.zip
+asl_dataset/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log 
