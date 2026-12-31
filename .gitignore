@@ -16,10 +16,14 @@ ENV/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Large model files
+# Large model files & training outputs
 *.pth
+*.pt
 *.h5
 *.onnx
+*.onnx.data
+artifacts/
+outputs/
 
 # Weights & Biases
 wandb/
@@ -27,10 +31,12 @@ wandb/
 # Dataset files
 asl_dataset.zip
 asl_dataset/
+data/
 
-# IDE files
+# IDE & OS files
 .vscode/
 .idea/
+.DS_Store
 
 # Logs
-*.log 
+*.log
